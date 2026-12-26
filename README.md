@@ -1,16 +1,62 @@
-## Hi there 👋
+Hi, I'm Eldric 👋
+Aspiring AI Engineer | Python Developer in Progress
 
-<!--
-**Eldric-hypasonix/Eldric-hypasonix** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an aspiring AI Engineer from Myanmar, passionate about programming, artificial intelligence, and emerging technologies.
 
-Here are some ideas to get you started:
+I'm currently building my programming foundations and working toward becoming an AI Engineer through consistent learning and practical projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎯 About Me
+🌏 Based in Myanmar
+💻 Interested in Artificial Intelligence and Software Engineering
+🐍 Currently strengthening my Python programming skills
+📚 Learning through practical exercises and personal projects
+🚀 Working toward becoming an AI Engineer
+📖 Currently Learning
+Python Programming
+Git & GitHub
+Linux & Command Line
+NumPy, Pandas & SQL
+Mathematics and Statistics for Machine Learning
+🔬 Future Learning Goals
+Machine Learning
+Deep Learning & PyTorch
+Large Language Models (LLMs)
+Retrieval-Augmented Generation (RAG)
+AI Application Development
+Model Deployment & Cloud Technologies
+🛠️ Technologies & Tools
+
+Currently Working With
+
+Python
+Git & GitHub
+HTML
+CSS
+JavaScript
+
+Exploring
+
+NumPy
+Pandas
+SQL
+Linux
+💻 Projects
+
+BDC Website
+
+A web development project built with HTML, CSS, and JavaScript.
+
+I'm continuing to develop my programming experience through practical projects and experimentation.
+
+🌱 My Goal
+
+My long-term goal is to become an AI Engineer capable of building useful, intelligent, and practical AI applications.
+
+I believe in continuous learning, building real projects, and improving one step at a time.
+
+📫 Connect With Me
+GitHub: @Eldric-hypasonix
+"Learn continuously. Build practically. Improve consistently."
+GitHub: @Eldric-hypasonix
+
+"Learn continuously. Build practically. Improve consistently."
